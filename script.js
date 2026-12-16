@@ -1,5 +1,5 @@
 // CUSTOMISE THIS FILE: change wedding date and WhatsApp number before publishing.
-const weddingDate = new Date("2027-02-14T18:00:00");
+const weddingDate = new Date("2027-02-11T18:00:00");
 const whatsappNumber = "919876543210"; // Replace with the couple's WhatsApp number, country code first.
 function updateCountdown(){
  const now=new Date(); let diff=Math.max(0,weddingDate-now);
